@@ -131,7 +131,7 @@
         border-bottom: 1px solid var(--line);
         margin-top: 28px;
       }
-      nav.toc ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 8px; flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; }
+      nav.toc ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 8px; flex-wrap: wrap; padding-bottom: 4px; }
       nav.toc li { flex: 0 0 auto; }
       nav.toc a {
         display: inline-flex; align-items: center; min-height: 44px;
@@ -140,6 +140,11 @@
         color: var(--ink); text-decoration: none; font-size: 0.9rem; font-weight: 500;
       }
       nav.toc a:hover { border-color: var(--accent); color: var(--accent); }
+      @media (max-width: 600px) {
+        nav.toc ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+        nav.toc a { display: flex; justify-content: center; width: 100%; padding: 4px 5px; font-size: 0.85rem; white-space: nowrap; }
+        section { scroll-margin-top: 148px; }
+      }
 
       /* ---------- Steps ---------- */
       .steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
@@ -201,15 +206,6 @@
       }
       .warn strong { font-weight: 700; }
       .warn p { margin: 0; }
-
-      /* ---------- Examples grid ---------- */
-      .examples { list-style: none; margin: 0 0 20px; padding: 0; display: grid; gap: 10px; }
-      @media (min-width: 640px) { .examples { grid-template-columns: 1fr 1fr 1fr; } }
-      .examples li {
-        background: var(--surface); border: 1px solid var(--line);
-        border-radius: 10px; padding: 12px 16px; font-weight: 500;
-      }
-      .examples li small { display: block; color: var(--ink-faint); font-weight: 400; margin-top: 2px; }
 
       /* ---------- FAQ ---------- */
       details.faq {
@@ -404,14 +400,6 @@
       <section id="spaces">
         <h2>5. 想持續使用，再做成空間</h2>
         <p>空間（Spaces）適合把常用的清單、規劃或紀錄做成可反覆開啟的小工具。一次性整理留在聊天就好，確定會常用再建立：</p>
-        <ul class="examples">
-          <li>旅行規劃<small>行程、景點、預算放在同一頁</small></li>
-          <li>訂單／禮物追蹤<small>買了什麼、送給誰、到了沒</small></li>
-          <li>食譜收藏<small>存下來的食譜集中管理</small></li>
-          <li>專案看板<small>待辦、進行中、已完成</small></li>
-          <li>每日儀表板<small>每天打開先看的一頁總覽</small></li>
-          <li>習慣追蹤<small>運動、閱讀等日常紀錄</small></li>
-        </ul>
         <h3>建立與修改</h3>
         <ol class="steps">
           <li>
@@ -427,10 +415,67 @@
             <p><strong>建好後，確認下次從哪裡開啟。</strong>請 Muse 指出你的版本中空間的入口，再試著關閉、重新開啟，確認資料有保留。</p>
           </li>
         </ol>
-        <div class="prompt" style="margin-top:16px;">
-          <code data-prompt>幫我做一個「旅行規劃」空間：可以新增想去的景點（名稱、地區、備註），能按天排進行程，最上面顯示總預算和已花金額。</code>
-          <button type="button" class="btn-copy" data-copy-btn>複製</button>
+        <h3 style="margin-top:24px;">選一個範例，直接複製</h3>
+        <p class="section-lede">先建立一個最常用的就好，欄位都能再改。以下範例先以你提供的資料為主，無須先連接其他帳號。</p>
+        <div class="cards">
+          <article class="card">
+            <h3>旅行規劃</h3>
+            <p class="when">行程、景點與預算放在同一頁。</p>
+            <div class="prompt">
+              <code data-prompt>幫我做一個「旅行規劃」空間：可以新增想去的景點（名稱、地區、備註），能按天排進行程，最上面顯示總預算和已花金額。</code>
+              <button type="button" class="btn-copy" data-copy-btn>複製</button>
+            </div>
+          </article>
+          <article class="card">
+            <h3>訂單／禮物追蹤</h3>
+            <p class="when">記錄買了什麼、送給誰、還有哪些沒到貨。</p>
+            <div class="prompt">
+              <code data-prompt>幫我做一個「訂單與禮物」空間：欄位有品名、送給誰、金額、預計到貨日和狀態（待購買／已下單／已收到／已送出），可依日期排序和篩選狀態，頂部顯示總花費。資料由我手動新增與更新，不用連接信箱。</code>
+              <button type="button" class="btn-copy" data-copy-btn>複製</button>
+            </div>
+          </article>
+          <article class="card">
+            <h3>食譜收藏</h3>
+            <p class="when">找得到食譜，也能整理要買的材料。</p>
+            <div class="prompt">
+              <code data-prompt>幫我做一個「食譜收藏」空間：每道食譜可填名稱、份量、食材與用量、步驟、來源連結和標籤，可搜尋名稱、依標籤篩選。選好這週要煮的食譜後，將相同食材且單位一致的用量加總成採買清單；不同單位分開列出。</code>
+              <button type="button" class="btn-copy" data-copy-btn>複製</button>
+            </div>
+          </article>
+          <article class="card">
+            <h3>專案看板</h3>
+            <p class="when">把要做的事分成待辦、進行中與已完成。</p>
+            <div class="prompt">
+              <code data-prompt>幫我做一個「個人專案看板」空間：分成待辦、進行中、已完成三欄。每張任務卡有名稱、截止日、下一步和備註，可以修改狀態，並標示已逾期但未完成的任務。先做空白看板，不要替我編造任務。</code>
+              <button type="button" class="btn-copy" data-copy-btn>複製</button>
+            </div>
+          </article>
+          <article class="card">
+            <h3>每日儀表板</h3>
+            <p class="when">每天只看今天最需要處理的幾件事。</p>
+            <div class="prompt">
+              <code data-prompt>幫我做一個「每日總覽」空間：最上方放今天最重要的 3 件事，下方放今日行程、待處理事項和隨手筆記。每項可勾選完成，未完成事項可移到其他日期；保留歷史日期供我回看。先讓我手動填寫，不用連接外部帳號。</code>
+              <button type="button" class="btn-copy" data-copy-btn>複製</button>
+            </div>
+          </article>
+          <article class="card">
+            <h3>習慣追蹤</h3>
+            <p class="when">簡單記錄運動、閱讀等日常習慣。</p>
+            <div class="prompt">
+              <code data-prompt>幫我做一個「習慣追蹤」空間：讓我自訂習慣名稱和每週目標次數，每天可勾選完成並寫一句備註。顯示本週各習慣已完成幾次、距離目標還差幾次，也能查看過去每週紀錄。同一天重複勾選不要重複計數。</code>
+              <button type="button" class="btn-copy" data-copy-btn>複製</button>
+            </div>
+          </article>
         </div>
+        <details class="faq" style="margin-top:16px;">
+          <summary>已經建好了，想調整欄位或排列？</summary>
+          <div class="answer">
+            <div class="prompt">
+              <code data-prompt>請修改剛剛的空間：新增「（欄位名稱）」欄，改成依「（日期／狀態）」排序。保留所有現有資料，完成後列出修改的地方，並告訴我如何重新開啟確認。</code>
+              <button type="button" class="btn-copy" data-copy-btn>複製</button>
+            </div>
+          </div>
+        </details>
         <div class="warn">
           <p><strong>刪除前先保留重要資料。</strong>先匯出或另存需要的內容，再依刪除畫面的提示操作。</p>
         </div>
