@@ -302,7 +302,64 @@
 
       <section id="uses">
         <h2>3. 挑一個常用情境</h2>
-        <p class="section-lede">先試旅行比價等一次性任務，再用信箱、社群與定時追蹤。複製後，把括號換成自己的需求；需要帳號資料時再<a href="#connectors">連接服務</a>。</p>
+        <h3>從今天就用得到的小事開始</h3>
+        <p class="section-lede">把括號改成自己的情況，貼上需要的文字或圖片就能試。涉及即時資訊時，請核對來源；提醒則確認真的出現在 Upcoming。</p>
+        <div class="cards" id="daily-examples">
+          <article class="card">
+            <h3>1. 冰箱剩這些，晚餐煮什麼？</h3>
+            <p class="when">把現有食材變成一餐，順便列出缺少的東西。</p>
+            <div class="prompt">
+              <code data-prompt>冰箱有（雞蛋、豆腐、高麗菜），我要煮（1）人份晚餐，最多花 20 分鐘，不吃（不吃的食材）。請安排兩道簡單料理，先用現有食材，列出步驟、用量與需要補買的清單；家裡有沒有的調味料先問我。</code>
+              <button type="button" class="btn-copy" data-copy-btn>複製</button>
+            </div>
+          </article>
+          <article class="card">
+            <h3>2. 出遊前，幫我檢查帶齊沒</h3>
+            <p class="when">依天數、活動和交通方式整理行李。</p>
+            <div class="prompt">
+              <code data-prompt>我要在（日期）去（目的地）玩（天數）天，搭（大眾運輸／開車），會去（活動或場所）。請整理可勾選的行李清單，分成隨身帶、行李箱、出發前要做的事；先查當地天氣再調整衣物，尚無可靠預報就標示待確認，不要把每種用品都塞進來。</code>
+              <button type="button" class="btn-copy" data-copy-btn>複製</button>
+            </div>
+          </article>
+          <article class="card">
+            <h3>3. 群組聊半天，聚餐到底決定了什麼？</h3>
+            <p class="when">把零散訊息整理成時間、地點與待確認事項。</p>
+            <div class="prompt">
+              <code data-prompt>請整理我貼上的聚餐群組對話：列出已確定的日期、時間、地點、參加者和預算；還沒決定的另外列出，不要把提議當成定案。最後幫我寫一則簡短確認訊息，我看過後自己傳。
+
+（貼上對話文字或附截圖）</code>
+              <button type="button" class="btn-copy" data-copy-btn>複製</button>
+            </div>
+          </article>
+          <article class="card">
+            <h3>4. 取貨、繳費、試用到期，別再忘記</h3>
+            <p class="when">用明確日期設定一次提醒，再確認是否建立。</p>
+            <div class="prompt">
+              <code data-prompt>請在台灣時間（YYYY-MM-DD）晚上（HH:mm）提醒我「（取包裹／繳費／決定是否續訂試用服務）」。只提醒，不要替我付款或取消。建立後告訴我確切日期、時間與提醒內容，讓我到 Upcoming 核對。</code>
+              <button type="button" class="btn-copy" data-copy-btn>複製</button>
+            </div>
+          </article>
+          <article class="card">
+            <h3>5. 網購想退貨，不知道怎麼開口</h3>
+            <p class="when">先整理退貨條件，再寫一段客服訊息。</p>
+            <div class="prompt">
+              <code data-prompt>我買的（商品）因為（原因）想退貨。請根據我附上的訂單資訊和賣場退貨規則，整理申請期限、要準備的資料與步驟；缺少的資料先問我。再寫一則禮貌簡短的客服訊息，先給我看，不要直接送出或提交退貨申請。</code>
+              <button type="button" class="btn-copy" data-copy-btn>複製</button>
+            </div>
+          </article>
+          <article class="card">
+            <h3>6. 週末只有半天，想輕鬆出去走走</h3>
+            <p class="when">限制範圍與預算，排一條不用趕的路線。</p>
+            <div class="prompt">
+              <code data-prompt>（日期）我想從（出發地）出門走走，只有下午 1 點到 6 點，全程搭大眾運輸，總預算（500）元。我喜歡（散步、咖啡、甜點），不想一直趕路。請先查營業時間、交通和天氣，排最多兩個主要停留點，附來源與雨天備案；先不要預約或訂位。</code>
+              <button type="button" class="btn-copy" data-copy-btn>複製</button>
+            </div>
+          </article>
+        </div>
+        <details class="faq" style="margin-top:20px;" id="more-uses">
+          <summary>需要比價、整理信箱或自動追蹤？看原有六種範例</summary>
+          <div class="answer">
+            <p>這些任務可能需要<a href="#connectors">連接帳號</a>，或確認追蹤的頻率與期限。</p>
         <div class="cards">
 
           <article class="card">
@@ -366,6 +423,8 @@
           </article>
 
         </div>
+          </div>
+        </details>
         <details class="faq" style="margin-top:20px;" id="schedule">
           <summary>用了定時任務，怎麼確認與取消？</summary>
           <div class="answer"><p>請 Muse 回報實際建立的任務、時區與下次執行時間，再到頭像下的 Upcoming 查看。取消可直接說「取消每天 7:30 的晨間簡報」，並確認清單已更新。手機通知也要開啟；重要期限請另設提醒。</p></div>
@@ -593,8 +652,9 @@
       </section>
       </main>
       <footer>
-        <p>參考來源：</p>
+        <p>參考來源（本頁提示詞為依功能改寫的使用情境，非逐項實測紀錄）：</p>
         <ul>
+          <li><a href="https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/amp/" target="_blank" rel="noopener">官方：採買清單與生活規劃</a> · <a href="https://muse.ai/blog/poppy-personal-agent-protocol" target="_blank" rel="noopener">退貨與商家互動情境</a></li>
           <li><a href="https://www.meta.com/help/superintelligence/1331373868832401/" target="_blank" rel="noopener">官方：開始使用 Muse</a></li>
           <li><a href="https://www.meta.com/help/superintelligence/1687253048996149/" target="_blank" rel="noopener">官方：連接器與解除連接</a> · <a href="https://www.meta.com/help/superintelligence/1385290430137537/" target="_blank" rel="noopener">權限與核准設定</a></li>
           <li><a href="https://www.meta.com/help/superintelligence/1484325780075655/" target="_blank" rel="noopener">官方：提醒與定時任務</a> · <a href="https://about.fb.com/news/2026/11/muse-is-now-available-in-australia/" target="_blank" rel="noopener">Spaces 介紹</a></li>
