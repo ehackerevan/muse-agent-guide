@@ -84,8 +84,6 @@
       .anchor-target, #daily-examples, #schedule { scroll-margin-top: 100px; }
       .first-task { margin-top: 28px; }
       .first-task > h3 { font-size: 1.25rem; margin-bottom: 12px; }
-      .overview-list { margin: 0; padding-left: 1.3em; display: grid; gap: 12px 28px; }
-      @media (min-width: 640px) { .overview-list { grid-template-columns: 1fr 1fr; } }
       .group-heading { margin: 28px 0 14px; font-size: 1.2rem; }
 
       /* ---------- Invite ---------- */
@@ -149,7 +147,7 @@
       nav.toc a:hover { border-color: var(--accent); color: var(--accent); }
       @media (max-width: 600px) {
         nav.toc ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
-        nav.toc a { display: flex; justify-content: center; width: 100%; padding: 4px 5px; font-size: 0.85rem; white-space: nowrap; }
+        nav.toc a { display: flex; justify-content: center; width: 100%; padding: 4px 2px; font-size: 0.82rem; text-align: center; white-space: normal; }
         section, .anchor-target, #daily-examples, #schedule { scroll-margin-top: 148px; }
       }
 
@@ -170,12 +168,12 @@
       .steps strong { color: var(--ink); }
 
       /* ---------- Cards & prompts ---------- */
-      .cards { display: grid; gap: 18px; }
+      .cards { display: grid; gap: 18px; align-items: start; }
       @media (min-width: 640px) { .cards { grid-template-columns: 1fr 1fr; } }
       .card {
         background: var(--surface); border: 1px solid var(--line);
         border-radius: var(--radius); padding: 20px;
-        display: flex; flex-direction: column;
+        display: flex; flex-direction: column; min-width: 0;
       }
       .card .when { color: var(--ink-soft); font-size: 0.95rem; margin-bottom: 14px; }
       .card .note {
@@ -187,7 +185,7 @@
         background: var(--code-bg); color: var(--code-ink);
         border-radius: 10px; padding: 14px 16px;
         display: flex; flex-direction: column; gap: 12px; align-items: stretch;
-        margin-top: auto;
+        margin-top: 0;
       }
       .prompt code {
         min-width: 0; font-family: "Noto Sans TC", sans-serif; font-size: 0.93rem; line-height: 1.65;
@@ -255,7 +253,7 @@
       <a class="skip-link" href="#start">跳到教學內容</a>
       <header class="hero">
         <h1>Muse 使用教學</h1>
-        <p class="positioning">第一次使用，從「先會交辦」開始。已經會用，就直接挑日常、IG／Threads、提醒追蹤或空間範例。</p>
+        <p class="positioning">選一件小事，複製範例交給 Muse。熟悉後，再試社群、提醒與空間工具。</p>
       </header>
       <nav class="toc" aria-label="本頁導覽">
         <ul>
@@ -271,59 +269,30 @@
       <main id="main">
       <section id="start">
         <h2>1. 先完成一個小任務</h2>
-        <p class="section-lede">開啟 Muse → 貼上資料 → 檢查成果。先用一次，再慢慢加上其他功能。</p>
-        <details class="faq" style="margin-bottom:20px;">
-          <summary>Muse 可以幫你做什麼？先看八種用法</summary>
-          <div class="answer">
-            <ol class="overview-list">
-              <li><a href="#mail-calendar">管信箱與行事曆</a>：接上 Gmail、Google 日曆，整理信件、找會議空檔、檢查撞期。</li>
-              <li><a href="#browser">開瀏覽器跑流程</a>：查資料、填表單、逐步完成任務。</li>
-              <li><a href="#tracking">背景繼續做</a>：支援的任務在關閉 App 後仍可繼續，有結果或需核准時再找你。</li>
-              <li><a href="#more-uses">比價、訂餐廳、排旅遊</a>：先依預算與喜好找選項，訂購前確認內容與權限。</li>
-              <li><a href="#spaces">做自己的小工具</a>：行程表、家庭預算、讀書計畫與資料儀表板。</li>
-              <li><a href="#muse-mail">建立專屬信箱</a>：將指定信件轉寄給 Muse，附上要它處理的事。</li>
-              <li><a href="#memory">記得你的偏好</a>：下次不用重講，也能請它忘記指定資訊。</li>
-              <li><a href="#social">連接社群、用 WhatsApp 對話</a>：FB、IG、Threads 的資料授權，與 WhatsApp 聊天入口。</li>
-            </ol>
-          </div>
-        </details>
+        <p class="section-lede">登入、貼上資料，再檢查結果。</p>
         <ol class="steps">
           <li><span class="step-num">1</span><p><strong>從官方入口開始。</strong>開啟 <a href="https://muse.ai/" target="_blank" rel="noopener">muse.ai</a>，或依官網指引下載 App，使用 Meta 帳號登入或建立帳號。</p></li>
-          <li><span class="step-num">2</span><p><strong>確認你的帳號能使用。</strong>開放地區與功能會有差異；若台灣商店找不到 App 或無法註冊，先查 <a href="https://www.meta.com/zh-tw/help/superintelligence/1303670544995562/" target="_blank" rel="noopener">官方使用說明</a>與畫面提示。</p></li>
-          <li><span class="step-num">3</span><p><strong>貼一小段文章，試試下面的任務。</strong>不必先設定外型、連接信箱或建立排程。</p></li>
+          <li><span class="step-num">2</span><p><strong>貼一小段文章，試試下面的任務。</strong>直接試用下方範例。</p></li>
         </ol>
 <div id="mindset" class="anchor-target first-task">
         <h3>試著交辦，看到結果再調整</h3>
-        <p>告訴 Muse 要做什麼、用哪些資料、最後交出什麼。先試一次性的整理，看到結果後再加需求。</p>
-        <div class="formula">
-          <span>任務</span> ＋ <span>資料範圍</span> ＋ <span>完成標準</span> ＋ <span>交付形式</span> ＋ <span>先確認的界線</span>
-        </div>
+        <p>說清楚<strong>要做什麼、用哪些資料、交出什麼</strong>，再依結果提出修改。</p>
         <div class="prompt">
           <code data-prompt>請把下面這段文章整理成 3 個重點，每點不超過 50 字，只根據原文，不補充猜測。最後列出 1 個我可以採取的行動。
 
 （在這裡貼上文章）</code>
           <button type="button" class="btn-copy" data-copy-btn>複製</button>
         </div>
-        <p class="note">完成時，先看重點是否符合原文、格式是否正確；需要來源的任務，再點開來源核對。</p>
+        <p class="note">先核對內容；不滿意就指出要修改的地方：</p>
         <div class="prompt">
           <code data-prompt>請把第 2 點寫得更白話，保留其他重點；原文沒提到的內容請移除。</code>
           <button type="button" class="btn-copy" data-copy-btn>複製</button>
         </div>
-        <details class="faq" style="margin-top:16px;">
-          <summary>要整理信件？看完整交辦範例</summary>
-          <div class="answer"><p>先完成<a href="#connectors">信箱連接</a>，再使用這段範例。</p>
-            <div class="prompt">
-              <code data-prompt>幫我整理這週未回覆的重要信件（任務）。只看主信箱、不要翻垃圾郵件（資料範圍），整理成一份待辦清單、每封附一句重點（交付形式），重要的先寫好回覆草稿（完成標準）；草稿先給我看，我說寄才寄（先確認的界線）。</code>
-              <button type="button" class="btn-copy" data-copy-btn>複製</button>
-            </div>
-          </div>
-        </details>
+
       </div>
         <details class="faq anchor-target" style="margin-top:20px;" id="browser">
-          <summary>它會怎麼做事？可以自己開瀏覽器嗎？</summary>
-          <div class="answer">
-            <p>Muse 配有個人獨立的雲端電腦與瀏覽器，可依你的指示查資料、填表單、執行多個步驟。你不必一直停留在 App；遇到登入、驗證、網站限制或需要核准時，可能仍需你協助。</p>
-            <p>想知道進度，可在聊天中開啟 Open browser 查看，使用 Take control 接手，或用 Stop the task 停止。交辦訂位或購買時，先寫清楚預算、偏好與「先給我確認」。</p>
+          <summary>可以幫我操作網頁嗎？</summary>
+          <div class="answer"><p>Muse 可在自己的雲端瀏覽器查資料、填表單、逐步完成任務。需要登入或核准時會找你；你也能從聊天開啟瀏覽器，查看、接手或停止。</p>
           </div>
         </details>
       </section>
@@ -389,7 +358,7 @@
 <div class="cards">
 <article class="card">
             <h3>旅行／購物比價</h3>
-            <p class="when">適合：買機票或比價購物時，想一次看完選項和總價，不想開十幾個分頁。</p>
+            <p class="when">比較機票或商品的價格與條件。</p>
             <div class="prompt">
               <code data-prompt>幫我找（出發日期）到（回程日期）、（出發地）到（目的地）的來回機票，經濟艙 1 人。列出最便宜、最快、時間最舒服的各一個選項，價格用含稅總價比較。先不要訂票。</code>
               <button type="button" class="btn-copy" data-copy-btn>複製</button>
@@ -398,7 +367,7 @@
           </article>
 <article class="card">
             <h3>信箱轉待辦與回覆草稿</h3>
-            <p class="when">適合：信箱堆了一堆未讀信，分不清哪些真的要處理、要回覆。</p>
+            <p class="when">找出該處理的信，先準備回覆草稿。</p>
             <div class="prompt">
               <code data-prompt>把我這週未回覆的信整理成待辦清單，依急迫程度排序，每封附一句重點。需要回覆的先幫我寫草稿，語氣禮貌簡短；草稿先給我確認，不要直接寄出。</code>
               <button type="button" class="btn-copy" data-copy-btn>複製</button>
@@ -407,21 +376,30 @@
           </article>
         </div>
           </div>
+        <details class="faq" style="margin-top:16px;">
+          <summary>要整理信件？看完整交辦範例</summary>
+          <div class="answer"><p>先完成<a href="#connectors">信箱連接</a>，再使用這段範例。</p>
+            <div class="prompt">
+              <code data-prompt>幫我整理這週未回覆的重要信件（任務）。只看主信箱、不要翻垃圾郵件（資料範圍），整理成一份待辦清單、每封附一句重點（交付形式），重要的先寫好回覆草稿（完成標準）；草稿先給我看，我說寄才寄（先確認的界線）。</code>
+              <button type="button" class="btn-copy" data-copy-btn>複製</button>
+            </div>
+          </div>
+        </details>
         </details>
       </section>
 
       <section id="social">
         <h2>3. Instagram 與 Threads：把滑到的資訊用起來</h2>
-<p class="section-lede">先確認 Muse 能讀取該貼文或收藏；社群帳號可能因帳號管理中心設定而已連接。讀不到時，改貼文字、截圖或可讀取的連結。以下是任務範例，實際能讀取或發布的範圍以你的帳號權限為準。</p>
+<p class="section-lede">先確認帳號已連接。讀不到貼文或收藏時，可改貼文字、截圖或連結；能使用的功能以帳號權限為準。</p>
         <details class="faq" style="margin-bottom:20px;">
           <summary>FB、IG、Threads 和 WhatsApp，要怎麼分？</summary>
-          <div class="answer"><p>Facebook、Instagram、Threads 是可連接的資料來源；在同一帳號管理中心時，部分連接可能已自動完成，仍要檢查實際權限。WhatsApp 則也能作為與 Muse 對話的入口：在帳號支援的地區與版本，依 App 指引連接後即可交辦任務。能用 WhatsApp 聊天，不代表 Muse 自動取得你所有私人對話。</p></div>
+          <div class="answer"><p>FB、IG、Threads 可作為資料來源，同一帳號管理中心的帳號可能已連接。WhatsApp 也可依 App 指引作為聊天入口，並不等於授權讀取所有私人對話。</p></div>
         </details>
         <h3 class="group-heading">Instagram：整理收藏、Reels 與發文草稿</h3>
 <div class="cards">
 <article class="card">
             <h3>收藏整理成餐廳清單</h3>
-            <p class="when">適合：在 Instagram 存了一堆餐廳、景點貼文，真正要用的時候翻不到、也沒整理。</p>
+            <p class="when">把收藏的餐廳分門別類，方便下次查找。</p>
             <div class="prompt">
               <code data-prompt>把我 Instagram 收藏裡的餐廳貼文整理成一份清單：店名、地區、料理類型、貼文連結。重複的合併，已經歇業的標出來。</code>
               <button type="button" class="btn-copy" data-copy-btn>複製</button>
@@ -430,7 +408,7 @@
           </article>
 <article class="card">
             <h3>收藏變行程</h3>
-            <p class="when">適合：收藏夾存了一堆餐廳和景點，出遊時想直接變成排得順的一日行程。</p>
+            <p class="when">把收藏的餐廳、景點排成順路的一日遊。</p>
             <div class="prompt">
               <code data-prompt>讀我 Instagram 收藏的台南餐廳和景點，依地區分類，排成一天動線順暢的行程，附營業時間與地圖連結。</code>
               <button type="button" class="btn-copy" data-copy-btn>複製</button>
@@ -438,7 +416,7 @@
           </article>
 <article class="card">
             <h3>貼文／Reels 重點整理</h3>
-            <p class="when">適合：看到美食或旅遊 Reels 想存下重點資訊，不想自己重播好幾次抄筆記。</p>
+            <p class="when">留下店名、地址等資訊，不用重播抄筆記。</p>
             <div class="prompt">
               <code data-prompt>分析這支 Instagram Reels，整理店名、地址、價格、營業時間和值得去的理由；看不清楚或不確定的資訊要標示待確認。</code>
               <button type="button" class="btn-copy" data-copy-btn>複製</button>
@@ -446,7 +424,7 @@
           </article>
 <article class="card">
             <h3>發文助手</h3>
-            <p class="when">適合：照片拍好了但文案卡關，想先看草稿、確認後再發布或排程。</p>
+            <p class="when">照片附上去，先看文案再決定要不要發。</p>
             <div class="prompt">
               <code data-prompt>依我附上的 3 張照片，寫兩版 Instagram 貼文文案和一則限時動態文字，先給我確認，不要直接發布；我確認後，若帳號支援發布排程再幫我設定，否則提供可手動發布的版本。</code>
               <button type="button" class="btn-copy" data-copy-btn>複製</button>
@@ -457,7 +435,7 @@
 <div class="cards">
 <article class="card">
             <h3>新品與優惠雷達</h3>
-            <p class="when">適合：想第一時間知道新品上市、期間限定和優惠消息，不想每天自己滑 Threads 找。</p>
+            <p class="when">追蹤新品、期間限定與優惠消息。</p>
             <div class="prompt">
               <code data-prompt>每天台灣時間早上 9 點搜尋 Threads 的台中抹茶甜點與各大手搖新品，只報新的貼文，附店家、價格和連結；沒有新消息就不用通知我。</code>
               <button type="button" class="btn-copy" data-copy-btn>複製</button>
@@ -465,7 +443,7 @@
           </article>
 <article class="card">
             <h3>餐廳與產品口碑避雷</h3>
-            <p class="when">適合：出門吃飯或下單前，先看真實口碑、避開地雷店和業配文。</p>
+            <p class="when">比較社群上的推薦、缺點與排隊情況。</p>
             <div class="prompt">
               <code data-prompt>搜尋 Threads 最近 30 天的台北拉麵推薦與避雷，整理重複被提到的店、價格、排隊情況和缺點，標出明示的贊助或廣告，無法判定的不要猜測。</code>
               <button type="button" class="btn-copy" data-copy-btn>複製</button>
@@ -473,7 +451,7 @@
           </article>
 <article class="card">
             <h3>長串貼文與留言整理</h3>
-            <p class="when">適合：熱門串文留言幾百則看不完，想快速知道大家的共識和重點資訊。</p>
+            <p class="when">快速看懂長串討論的重點與不同意見。</p>
             <div class="prompt">
               <code data-prompt>讀這篇 Threads 貼文和留言，整理共識、不同意見與實用資訊；如果留言抓不完整，請說明實際讀取的範圍；無法確認的留言總數不要猜測。</code>
               <button type="button" class="btn-copy" data-copy-btn>複製</button>
@@ -487,11 +465,11 @@
 
       <section id="tracking">
         <h2>4. 固定要做的事，設定提醒與追蹤</h2>
-        <p class="section-lede">一次提醒可用前面的<a href="#daily-examples">到期提醒範例</a>；需要反覆整理或查詢，再試以下用法。支援的任務可在關閉 App 後繼續進行，有結果或需要核准時再回來找你；先確認任務已建立、時間與通知條件。</p>
+        <p class="section-lede">先確認頻率、時區與通知條件。支援的任務在關閉 App 後仍可繼續，有結果或需核准時再通知你。</p>
 <div class="cards">
 <article class="card">
             <h3>晨間簡報</h3>
-            <p class="when">適合：每天出門前想一次掌握今天的重點，不想自己逐個 App 點開看。</p>
+            <p class="when">一次掌握今天的行程、重要信件與天氣。</p>
             <div class="prompt">
               <code data-prompt>每天台灣時間早上 7:30，幫我整理一份晨間簡報：今天的行事曆、重要未讀信件（只列需要我回覆的）、今天的天氣和降雨機率。有行程衝突或快遲到的事先標出來。</code>
               <button type="button" class="btn-copy" data-copy-btn>複製</button>
@@ -500,7 +478,7 @@
           </article>
 <article class="card">
             <h3>價格／補貨守候</h3>
-            <p class="when">適合：想買的東西在等降價，或熱門商品缺貨、不想天天自己刷頁面。</p>
+            <p class="when">降到目標價或補貨時，再通知你。</p>
             <div class="prompt">
               <code data-prompt>幫我守候這件商品（貼上商品連結）：價格降到 NT$（目標價）以下，或重新補貨時，通知我並附上連結和當下價格。先不要下單，等我確認。</code>
               <button type="button" class="btn-copy" data-copy-btn>複製</button>
@@ -509,7 +487,7 @@
           </article>
 <article class="card">
             <h3>長期主題追蹤</h3>
-            <p class="when">適合：有固定在追的主題（演唱會開賣、新品上市、某個領域的新消息），不想每天自己搜尋。</p>
+            <p class="when">只通知值得留意的新消息。</p>
             <div class="prompt">
               <code data-prompt>每週一台灣時間早上 9 點，幫我追蹤「（主題）」：只報過去 7 天新公布、而且和台灣有關的消息，附發布日期與原始來源。有重要更新才通知我，沒有就不用回覆，不要湊數。</code>
               <button type="button" class="btn-copy" data-copy-btn>複製</button>
@@ -519,30 +497,13 @@
         </div>
 <details class="faq" style="margin-top:20px;" id="schedule">
           <summary>用了定時任務，怎麼確認與取消？</summary>
-          <div class="answer"><p>請 Muse 回報實際建立的任務、時區與下次執行時間，再到頭像下的 Upcoming 查看。取消可直接說「取消每天 7:30 的晨間簡報」，並確認清單已更新。手機通知也要開啟；重要期限請另設提醒。</p></div>
+          <div class="answer"><p>到頭像下的 Upcoming 核對任務與下次時間。取消時直接說明是哪一項，再確認清單已更新。重要期限請另設提醒。</p></div>
         </details>
       </section>
 
       <section id="spaces">
         <h2>5. 反覆查看的內容，做成空間工具</h2>
-        <p>空間（Spaces）適合把常用的清單、規劃或紀錄做成可反覆開啟的小工具。一次性整理留在聊天就好，確定會常用再建立行程表、家庭預算、讀書計畫或資料儀表板：</p>
-        <h3>建立與修改</h3>
-        <ol class="steps">
-          <li>
-            <span class="step-num">1</span>
-            <p><strong>用一句話說你要的工具。</strong>講清楚要追蹤什麼、想看到哪些欄位或區塊。</p>
-          </li>
-          <li>
-            <span class="step-num">2</span>
-            <p><strong>看第一版，邊用邊改。</strong>覺得缺欄位、想換排列，直接說「加上價格欄」「改成按日期排」，它會直接更新同一個空間。</p>
-          </li>
-          <li>
-            <span class="step-num">3</span>
-            <p><strong>建好後，確認下次從哪裡開啟。</strong>請 Muse 指出你的版本中空間的入口，再試著關閉、重新開啟，確認資料有保留。</p>
-          </li>
-        </ol>
-        <h3 style="margin-top:24px;">選一個範例，直接複製</h3>
-        <p class="section-lede">先建立一個最常用的就好，欄位都能再改。以下範例先以你提供的資料為主，無須先連接其他帳號。</p>
+        <p class="section-lede">空間是可反覆開啟的小工具。選一個範例建立，再直接要求加欄位或改排列。</p>
         <div class="cards">
           <article class="card">
             <h3>旅行規劃</h3>
@@ -611,14 +572,13 @@
           </div>
         </details>
         <div class="warn">
-          <p><strong>刪除前先保留重要資料。</strong>先匯出或另存需要的內容，再依刪除畫面的提示操作。</p>
+          <p>刪除空間前，先另存重要資料。</p>
         </div>
       </section>
 
       <section id="connectors">
         <h2>6. 需要私人資料時，再連接帳號</h2>
-        <p>連接器（Connectors）讓 Muse 在授權範圍內使用信箱、行事曆等服務。只連這次任務需要的帳號；不連接，也能整理你貼上的文字、檔案或可讀取的公開網頁。</p>
-        <p class="section-lede">要整理信箱、行事曆或社群收藏時，再回來設定。只使用貼上的文字或圖片，可以先跳過這區。</p>
+        <p class="section-lede">要讀取信箱、行事曆或收藏時，再連接需要的服務；貼文字、圖片就能完成的任務，可先跳過。</p>
         <details class="faq anchor-target" style="margin-bottom:20px;" id="mail-calendar">
           <summary>接上 Gmail 與 Google 日曆後，可以交辦什麼？</summary>
           <div class="answer"><p>可整理信件、找會議空檔與檢查行程衝突。先讓它整理和提出方案，確認後再建立活動或寄出邀請。</p>
@@ -633,7 +593,7 @@
           </li>
           <li>
             <span class="step-num">2</span>
-            <p><strong>跳到該服務的官方頁面登入並同意授權。</strong>登入在對方的頁面完成，不要把密碼貼進聊天。</p>
+            <p><strong>在該服務的官方頁面登入並核對授權。</strong>密碼與驗證碼不要貼進聊天。</p>
           </li>
           <li>
             <span class="step-num">3</span>
@@ -643,18 +603,16 @@
         <details class="faq anchor-target" style="margin-top:20px;" id="muse-mail">
           <summary>專屬 @muse.ai 信箱：轉寄指定信件給它處理</summary>
           <div class="answer">
-            <p>可請 Muse 建立自己的 @muse.ai 地址，再依 App 指引驗證你用來寄指令的外部信箱。將要處理的信轉寄過去，並寫上明確需求；這和直接連接整個 Gmail 信箱是兩種方式。</p>
-            <p><strong>地址先想好再設定：</strong>是否能修改地址，以建立畫面的提示為準。官方說明明確提到可修改「寄件人顯示名稱」，這與信箱地址不同。</p>
+            <p>請 Muse 建立 @muse.ai 地址，依指引驗證你的寄件信箱，再轉寄指定信件並寫上需求；不必因此開放整個信箱。</p>
+            <p>建立地址前，先看清楚畫面中的命名與修改限制。</p>
             <div class="prompt"><code data-prompt>請整理這封轉寄給你的訂房確認信，列出入住與退房日期、地址、入住方式、取消期限和我還要做的事。原信沒寫的請標示待確認；不要替我取消、改訂或對外寄信。</code><button type="button" class="btn-copy" data-copy-btn>複製</button></div>
           </div>
         </details>
         <h3 class="group-heading">安全界線：授權開多大，由你決定</h3>
-        <p>Muse 的個人雲端電腦與其他使用者隔離；實際能看什麼、做什麼，仍由你連接的服務與核准設定決定。</p>
         <ul class="plain-list" style="margin-top:16px;">
-          <li><strong>先從唯讀開始：</strong>支援的信箱連接器可設定只讀取、不寄送；請核對連接器實際權限。聊天裡說「不要寄」與設定成唯讀是兩回事。</li>
-          <li><strong>寄出、發布、付款或刪除前先看內容：</strong>在指令裡寫明「先給我確認」，並到設定的 Permissions 檢查核准方式；是否再次詢問會受既有授權影響。</li>
-          <li><strong>密碼與驗證碼只在服務的官方登入頁輸入。</strong></li>
-          <li><strong>不再使用就到設定解除連接：</strong>這會停止後續資料交換，但不會自動清除先前用過的資料、對話或記憶。</li>
+          <li><strong>先從唯讀開始：</strong>連接器若支援，可設為只讀取、不寄送。</li>
+          <li><strong>寄出、發布、付款或刪除前先看內容：</strong>在指令寫明「先給我確認」，並檢查設定中的 Permissions。</li>
+          <li><strong>不再使用就到設定解除連接：</strong>停止後續存取；既有對話與記憶需另外管理。</li>
         </ul>
       </section>
 
@@ -662,17 +620,16 @@
         <h2>選用：記憶、名字與外型</h2>
         <details class="faq anchor-target" id="memory">
           <summary>記住我的偏好，或忘掉指定資訊</summary>
-          <div class="answer"><p>Muse 會累積你分享的背景與偏好，讓後續交辦不必每次重說。你可以詢問它記住了什麼，或請它忘記指定資訊；需要某天主動通知，仍要另外設定提醒。</p>
+          <div class="answer"><p>可請 Muse 記住或忘記指定資訊；要在某天收到通知，仍需另外設定提醒。</p>
             <div class="prompt"><code data-prompt>請記住：我安排旅行時會全程搭大眾運輸，不喜歡太趕的行程。之後協助我規劃時，先依這兩個偏好安排。</code><button type="button" class="btn-copy" data-copy-btn>複製</button></div>
             <div class="prompt" style="margin-top:12px;"><code data-prompt>請找出並忘記我先前分享的「（指定主題或資訊）」，完成後說明實際處理的範圍，以及有哪些內容需要我到設定另外管理。</code><button type="button" class="btn-copy" data-copy-btn>複製</button></div>
-            <p style="margin-top:12px;">忘記會盡力處理指定資訊，不等於刪除所有對話、原始檔或外部服務資料；需要時再到資料管理設定處理。</p>
+            <p style="margin-top:12px;">忘記偏好不等於刪除對話或原始檔；需要時到資料設定另外處理。</p>
           </div>
         </details>
         <details class="faq">
           <summary>想替 Muse 換外型？展開步驟與範例</summary>
           <div class="answer">
-            <p>可從頭像的 Identity／身分編輯入口找更改外型，或直接在聊天提出。介面依版本而異，依畫面選候選外型並確認套用。</p>
-        <h3 style="margin-top:20px;">可直接套用的提示詞</h3>
+            <p>直接在聊天描述想要的外型，依畫面選擇並套用。</p>
         <p style="color:var(--ink-soft);">用文字描述：</p>
         <div class="prompt" style="margin-bottom:12px;">
           <code data-prompt>把你的外型換成一隻戴耳機、坐在筆電前的奶油色毛絨兔，柔和插畫風。</code>
@@ -692,11 +649,11 @@
         <h2>遇到問題時</h2>
         <details class="faq">
           <summary>Muse 說做完了，但我找不到成果？</summary>
-          <div class="answer"><p>請它提供成果連結、檔案或實際完成的項目，再親自開啟確認。排程到 Upcoming 查看；如果只是提出建議，請它說明還缺什麼才能完成。</p></div>
+          <div class="answer"><p>請它提供成果連結或檔案，親自開啟確認；排程則到 Upcoming 查看。</p></div>
         </details>
         <details class="faq">
           <summary>連接成功，為什麼還是讀不到？</summary>
-          <div class="answer"><p>先核對連接的帳號與授權範圍，請 Muse 回報讀取失敗的原因，不要反覆授權所有權限。私人貼文、收藏或影片可能無法完整讀取，可改貼文字或截圖。</p></div>
+          <div class="answer"><p>核對帳號與權限，請它說明原因；仍讀不到時，改貼文字或截圖。</p></div>
         </details>
         <details class="faq">
           <summary>一定要付費嗎？</summary>
@@ -705,7 +662,7 @@
       </section>
       </main>
       <footer>
-        <p>參考來源（本頁提示詞為依功能改寫的使用情境，非逐項實測紀錄）：</p>
+        <details class="faq"><summary>官方參考資料</summary><div class="answer">
         <ul>
           <li><a href="https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/amp/" target="_blank" rel="noopener">官方：採買清單與生活規劃</a> · <a href="https://muse.ai/blog/poppy-personal-agent-protocol" target="_blank" rel="noopener">退貨與商家互動情境</a></li>
           <li><a href="https://www.meta.com/help/superintelligence/1331373868832401/" target="_blank" rel="noopener">官方：開始使用 Muse</a></li>
@@ -715,7 +672,8 @@
           <li><a href="https://www.meta.com/help/superintelligence/1149305437517250/" target="_blank" rel="noopener">官方：Muse 專屬信箱</a> · <a href="https://www.meta.com/help/superintelligence/2124746764949121/" target="_blank" rel="noopener">瀏覽器操作</a> · <a href="https://www.meta.com/help/superintelligence/2225571704857152/" target="_blank" rel="noopener">記憶與資料管理</a></li>
           <li><a href="https://ai.meta.com/muse/" target="_blank" rel="noopener">官方：雲端電腦與 WhatsApp</a></li>
         </ul>
-        <p>本頁為個人整理的非官方教學頁面，與 Meta 無關；功能與方案以 <a href="https://muse.ai/" target="_blank" rel="noopener">muse.ai</a> 官方公告為準。更新日期：2026-12-10。</p>
+        </div></details>
+        <p>非官方教學；功能與方案以 <a href="https://muse.ai/" target="_blank" rel="noopener">muse.ai</a> 官方公告為準。更新日期：2026-12-10。</p>
       </footer>
 
     </div>
