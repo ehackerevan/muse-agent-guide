@@ -84,6 +84,8 @@
       .anchor-target, #daily-examples, #schedule { scroll-margin-top: 100px; }
       .first-task { margin-top: 28px; }
       .first-task > h3 { font-size: 1.25rem; margin-bottom: 12px; }
+      .overview-list { margin: 0; padding-left: 1.3em; display: grid; gap: 12px 28px; }
+      @media (min-width: 640px) { .overview-list { grid-template-columns: 1fr 1fr; } }
       .group-heading { margin: 28px 0 14px; font-size: 1.2rem; }
 
       /* ---------- Invite ---------- */
@@ -270,6 +272,21 @@
       <section id="start">
         <h2>1. 先完成一個小任務</h2>
         <p class="section-lede">開啟 Muse → 貼上資料 → 檢查成果。先用一次，再慢慢加上其他功能。</p>
+        <details class="faq" style="margin-bottom:20px;">
+          <summary>Muse 可以幫你做什麼？先看八種用法</summary>
+          <div class="answer">
+            <ol class="overview-list">
+              <li><a href="#mail-calendar">管信箱與行事曆</a>：接上 Gmail、Google 日曆，整理信件、找會議空檔、檢查撞期。</li>
+              <li><a href="#browser">開瀏覽器跑流程</a>：查資料、填表單、逐步完成任務。</li>
+              <li><a href="#tracking">背景繼續做</a>：支援的任務在關閉 App 後仍可繼續，有結果或需核准時再找你。</li>
+              <li><a href="#more-uses">比價、訂餐廳、排旅遊</a>：先依預算與喜好找選項，訂購前確認內容與權限。</li>
+              <li><a href="#spaces">做自己的小工具</a>：行程表、家庭預算、讀書計畫與資料儀表板。</li>
+              <li><a href="#muse-mail">建立專屬信箱</a>：將指定信件轉寄給 Muse，附上要它處理的事。</li>
+              <li><a href="#memory">記得你的偏好</a>：下次不用重講，也能請它忘記指定資訊。</li>
+              <li><a href="#social">連接社群、用 WhatsApp 對話</a>：FB、IG、Threads 的資料授權，與 WhatsApp 聊天入口。</li>
+            </ol>
+          </div>
+        </details>
         <ol class="steps">
           <li><span class="step-num">1</span><p><strong>從官方入口開始。</strong>開啟 <a href="https://muse.ai/" target="_blank" rel="noopener">muse.ai</a>，或依官網指引下載 App，使用 Meta 帳號登入或建立帳號。</p></li>
           <li><span class="step-num">2</span><p><strong>確認你的帳號能使用。</strong>開放地區與功能會有差異；若台灣商店找不到 App 或無法註冊，先查 <a href="https://www.meta.com/zh-tw/help/superintelligence/1303670544995562/" target="_blank" rel="noopener">官方使用說明</a>與畫面提示。</p></li>
@@ -302,6 +319,13 @@
           </div>
         </details>
       </div>
+        <details class="faq anchor-target" style="margin-top:20px;" id="browser">
+          <summary>它會怎麼做事？可以自己開瀏覽器嗎？</summary>
+          <div class="answer">
+            <p>Muse 配有個人獨立的雲端電腦與瀏覽器，可依你的指示查資料、填表單、執行多個步驟。你不必一直停留在 App；遇到登入、驗證、網站限制或需要核准時，可能仍需你協助。</p>
+            <p>想知道進度，可在聊天中開啟 Open browser 查看，使用 Take control 接手，或用 Stop the task 停止。交辦訂位或購買時，先寫清楚預算、偏好與「先給我確認」。</p>
+          </div>
+        </details>
       </section>
 
       <section id="uses">
@@ -389,6 +413,10 @@
       <section id="social">
         <h2>3. Instagram 與 Threads：把滑到的資訊用起來</h2>
 <p class="section-lede">先確認 Muse 能讀取該貼文或收藏；社群帳號可能因帳號管理中心設定而已連接。讀不到時，改貼文字、截圖或可讀取的連結。以下是任務範例，實際能讀取或發布的範圍以你的帳號權限為準。</p>
+        <details class="faq" style="margin-bottom:20px;">
+          <summary>FB、IG、Threads 和 WhatsApp，要怎麼分？</summary>
+          <div class="answer"><p>Facebook、Instagram、Threads 是可連接的資料來源；在同一帳號管理中心時，部分連接可能已自動完成，仍要檢查實際權限。WhatsApp 則也能作為與 Muse 對話的入口：在帳號支援的地區與版本，依 App 指引連接後即可交辦任務。能用 WhatsApp 聊天，不代表 Muse 自動取得你所有私人對話。</p></div>
+        </details>
         <h3 class="group-heading">Instagram：整理收藏、Reels 與發文草稿</h3>
 <div class="cards">
 <article class="card">
@@ -459,7 +487,7 @@
 
       <section id="tracking">
         <h2>4. 固定要做的事，設定提醒與追蹤</h2>
-        <p class="section-lede">一次提醒可用前面的<a href="#daily-examples">到期提醒範例</a>；需要反覆整理或查詢，再試以下用法。先確認時間、頻率與通知條件。</p>
+        <p class="section-lede">一次提醒可用前面的<a href="#daily-examples">到期提醒範例</a>；需要反覆整理或查詢，再試以下用法。支援的任務可在關閉 App 後繼續進行，有結果或需要核准時再回來找你；先確認任務已建立、時間與通知條件。</p>
 <div class="cards">
 <article class="card">
             <h3>晨間簡報</h3>
@@ -497,7 +525,7 @@
 
       <section id="spaces">
         <h2>5. 反覆查看的內容，做成空間工具</h2>
-        <p>空間（Spaces）適合把常用的清單、規劃或紀錄做成可反覆開啟的小工具。一次性整理留在聊天就好，確定會常用再建立：</p>
+        <p>空間（Spaces）適合把常用的清單、規劃或紀錄做成可反覆開啟的小工具。一次性整理留在聊天就好，確定會常用再建立行程表、家庭預算、讀書計畫或資料儀表板：</p>
         <h3>建立與修改</h3>
         <ol class="steps">
           <li>
@@ -564,6 +592,14 @@
               <button type="button" class="btn-copy" data-copy-btn>複製</button>
             </div>
           </article>
+          <article class="card">
+            <h3>家庭預算表</h3><p class="when">掌握每月固定支出、日常花費與剩餘預算。</p>
+            <div class="prompt"><code data-prompt>幫我做一個「家庭預算」空間：可設定月份、月預算與支出分類，每筆支出填日期、項目、金額和備註，顯示本月總支出、各類別合計和剩餘預算。保留歷史月份，先讓我手動輸入，不用連接銀行帳戶。</code><button type="button" class="btn-copy" data-copy-btn>複製</button></div>
+          </article>
+          <article class="card">
+            <h3>讀書計畫</h3><p class="when">把教材範圍排進每天可用的時間。</p>
+            <div class="prompt"><code data-prompt>幫我做一個「讀書計畫」空間：我會提供考試日期、教材章節、每天可讀時間和每週休息日。安排每天的閱讀與複習進度，可標記完成、記錄不熟的章節；進度落後時，先列出調整方案讓我選，不要刪掉已完成紀錄。</code><button type="button" class="btn-copy" data-copy-btn>複製</button></div>
+          </article>
         </div>
         <details class="faq" style="margin-top:16px;">
           <summary>已經建好了，想調整欄位或排列？</summary>
@@ -583,6 +619,12 @@
         <h2>6. 需要私人資料時，再連接帳號</h2>
         <p>連接器（Connectors）讓 Muse 在授權範圍內使用信箱、行事曆等服務。只連這次任務需要的帳號；不連接，也能整理你貼上的文字、檔案或可讀取的公開網頁。</p>
         <p class="section-lede">要整理信箱、行事曆或社群收藏時，再回來設定。只使用貼上的文字或圖片，可以先跳過這區。</p>
+        <details class="faq anchor-target" style="margin-bottom:20px;" id="mail-calendar">
+          <summary>接上 Gmail 與 Google 日曆後，可以交辦什麼？</summary>
+          <div class="answer"><p>可整理信件、找會議空檔與檢查行程衝突。先讓它整理和提出方案，確認後再建立活動或寄出邀請。</p>
+            <div class="prompt"><code data-prompt>請讀取我指定 Gmail 帳號中（日期範圍）的會議邀約，和我指定的 Google 日曆比對，列出時間、參與者及撞期情況。有衝突就提供兩個空檔，先給我確認；不要自行移動原行程、建立活動或寄信。</code><button type="button" class="btn-copy" data-copy-btn>複製</button></div>
+          </div>
+        </details>
         <h3>連接步驟</h3>
         <ol class="steps">
           <li>
@@ -598,7 +640,18 @@
             <p><strong>回到 Muse 做一次唯讀確認</strong>，例如「列出今天的行程，附使用的帳號與行事曆名稱，不要新增或修改。」再和原行事曆核對。</p>
           </li>
         </ol>
+        <details class="faq anchor-target" style="margin-top:20px;" id="muse-mail">
+          <summary>專屬 @muse.ai 信箱：轉寄指定信件給它處理</summary>
+          <div class="answer">
+            <p>可請 Muse 建立自己的 @muse.ai 地址，再依 App 指引驗證你用來寄指令的外部信箱。將要處理的信轉寄過去，並寫上明確需求；這和直接連接整個 Gmail 信箱是兩種方式。</p>
+            <p><strong>地址先想好再設定：</strong>是否能修改地址，以建立畫面的提示為準。官方說明明確提到可修改「寄件人顯示名稱」，這與信箱地址不同。</p>
+            <div class="prompt"><code data-prompt>請整理這封轉寄給你的訂房確認信，列出入住與退房日期、地址、入住方式、取消期限和我還要做的事。原信沒寫的請標示待確認；不要替我取消、改訂或對外寄信。</code><button type="button" class="btn-copy" data-copy-btn>複製</button></div>
+          </div>
+        </details>
+        <h3 class="group-heading">安全界線：授權開多大，由你決定</h3>
+        <p>Muse 的個人雲端電腦與其他使用者隔離；實際能看什麼、做什麼，仍由你連接的服務與核准設定決定。</p>
         <ul class="plain-list" style="margin-top:16px;">
+          <li><strong>先從唯讀開始：</strong>支援的信箱連接器可設定只讀取、不寄送；請核對連接器實際權限。聊天裡說「不要寄」與設定成唯讀是兩回事。</li>
           <li><strong>寄出、發布、付款或刪除前先看內容：</strong>在指令裡寫明「先給我確認」，並到設定的 Permissions 檢查核准方式；是否再次詢問會受既有授權影響。</li>
           <li><strong>密碼與驗證碼只在服務的官方登入頁輸入。</strong></li>
           <li><strong>不再使用就到設定解除連接：</strong>這會停止後續資料交換，但不會自動清除先前用過的資料、對話或記憶。</li>
@@ -606,7 +659,15 @@
       </section>
 
       <section id="avatar">
-        <h2>選用：更改名字與外型</h2>
+        <h2>選用：記憶、名字與外型</h2>
+        <details class="faq anchor-target" id="memory">
+          <summary>記住我的偏好，或忘掉指定資訊</summary>
+          <div class="answer"><p>Muse 會累積你分享的背景與偏好，讓後續交辦不必每次重說。你可以詢問它記住了什麼，或請它忘記指定資訊；需要某天主動通知，仍要另外設定提醒。</p>
+            <div class="prompt"><code data-prompt>請記住：我安排旅行時會全程搭大眾運輸，不喜歡太趕的行程。之後協助我規劃時，先依這兩個偏好安排。</code><button type="button" class="btn-copy" data-copy-btn>複製</button></div>
+            <div class="prompt" style="margin-top:12px;"><code data-prompt>請找出並忘記我先前分享的「（指定主題或資訊）」，完成後說明實際處理的範圍，以及有哪些內容需要我到設定另外管理。</code><button type="button" class="btn-copy" data-copy-btn>複製</button></div>
+            <p style="margin-top:12px;">忘記會盡力處理指定資訊，不等於刪除所有對話、原始檔或外部服務資料；需要時再到資料管理設定處理。</p>
+          </div>
+        </details>
         <details class="faq">
           <summary>想替 Muse 換外型？展開步驟與範例</summary>
           <div class="answer">
@@ -651,6 +712,8 @@
           <li><a href="https://www.meta.com/help/superintelligence/1687253048996149/" target="_blank" rel="noopener">官方：連接器與解除連接</a> · <a href="https://www.meta.com/help/superintelligence/1385290430137537/" target="_blank" rel="noopener">權限與核准設定</a></li>
           <li><a href="https://www.meta.com/help/superintelligence/1484325780075655/" target="_blank" rel="noopener">官方：提醒與定時任務</a> · <a href="https://about.fb.com/news/2026/11/muse-is-now-available-in-australia/" target="_blank" rel="noopener">Spaces 介紹</a></li>
           <li><a href="https://www.meta.com/hu-hu/help/subscriptions/1021145227643680/" target="_blank" rel="noopener">官方：免費額度與訂閱</a></li>
+          <li><a href="https://www.meta.com/help/superintelligence/1149305437517250/" target="_blank" rel="noopener">官方：Muse 專屬信箱</a> · <a href="https://www.meta.com/help/superintelligence/2124746764949121/" target="_blank" rel="noopener">瀏覽器操作</a> · <a href="https://www.meta.com/help/superintelligence/2225571704857152/" target="_blank" rel="noopener">記憶與資料管理</a></li>
+          <li><a href="https://ai.meta.com/muse/" target="_blank" rel="noopener">官方：雲端電腦與 WhatsApp</a></li>
         </ul>
         <p>本頁為個人整理的非官方教學頁面，與 Meta 無關；功能與方案以 <a href="https://muse.ai/" target="_blank" rel="noopener">muse.ai</a> 官方公告為準。更新日期：2026-12-10。</p>
       </footer>
